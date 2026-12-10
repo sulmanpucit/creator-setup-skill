@@ -53,11 +53,11 @@ The menu labels in the app change from time to time. If you can't find the uploa
 
 ## How to use it
 
-Once it is installed, you only have to ask.
+Install it first (see above). After that, you only have to ask. You never paste a prompt: Claude already has the instructions.
 
 1. Open a new chat in Claude.
-2. Type: **Help me start a channel.**
-   In Claude Code you can also type `/creator-setup:creator-setup`.
+2. Type: **Use the creator setup skill to help me start a channel.**
+   Naming the skill makes sure Claude uses it. A shorter "help me start a channel" usually works too. In Claude Code you can also type `/creator-setup:creator-setup`.
 3. Claude tells you what it can do on your computer, then asks a few questions about you and what you want to make. Answer in your own words.
 4. From there it works through the steps one at a time. It stops and asks whenever it needs a decision, a login or a verification code from you.
 
