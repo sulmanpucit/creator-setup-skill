@@ -1,0 +1,72 @@
+<!doctype html>
+<!--
+  Banner template for the creator-setup skill.
+
+  How to use it:
+  1. Look up the current banner size and safe area for the platform.
+  2. Set the variables in :root below: --w and --h (the banner size in pixels),
+     --safe-w and --safe-h (the safe area), the colours, and the photo side.
+  3. Replace the headline, the small line and the photo.
+  4. Open the file in a browser and capture it at 2x device scale so it is sharp.
+     Turn off the guide (set --guide to none) before the final capture.
+
+  Layout: headline on one side, photo in a circle on the other, calm background,
+  one accent colour. Everything important stays inside the safe area.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Banner</title>
+<style>
+  :root {
+    --w: 2560px;            /* banner width: replace with the platform's current size */
+    --h: 1440px;            /* banner height */
+    --safe-w: 1546px;       /* safe area width: replace with the platform's current value */
+    --safe-h: 423px;        /* safe area height */
+    --bg-1: #0b2b30;        /* background, darker */
+    --bg-2: #12454c;        /* background, lighter */
+    --accent: #2fc4b8;      /* the one accent colour */
+    --text: #ffffff;
+    --guide: 2px dashed rgba(255, 255, 255, .35);  /* set to none for the final capture */
+    --photo-order: 2;       /* 2 = photo on the right, 0 = photo on the left */
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #111; }
+  .banner {
+    width: var(--w); height: var(--h);
+    background: linear-gradient(120deg, var(--bg-1), var(--bg-2));
+    display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; color: var(--text);
+  }
+  .safe {
+    width: var(--safe-w); height: var(--safe-h);
+    outline: var(--guide);
+    display: flex; align-items: center; justify-content: space-between;
+    gap: calc(var(--safe-h) * .12); padding: 0 calc(var(--safe-h) * .08);
+  }
+  .words { flex: 1; min-width: 0; }
+  .rule { width: calc(var(--safe-h) * .14); height: calc(var(--safe-h) * .012); background: var(--accent); margin-bottom: calc(var(--safe-h) * .06); }
+  h1 { font-size: calc(var(--safe-h) * .2); line-height: 1.08; font-weight: 500; }
+  p { margin-top: calc(var(--safe-h) * .06); font: 400 calc(var(--safe-h) * .075)/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; opacity: .85; }
+  .photo {
+    order: var(--photo-order);
+    width: calc(var(--safe-h) * .78); aspect-ratio: 1; border-radius: 50%; flex: none;
+    background: var(--accent) center / cover no-repeat;
+    box-shadow: 0 0 0 calc(var(--safe-h) * .02) rgba(255, 255, 255, .12);
+    /* add the photo: background-image: url("photo.jpg"); */
+  }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="safe">
+      <div class="words">
+        <div class="rule"></div>
+        <h1>Your 7 to 12 word promise goes here.</h1>
+        <p>A short second line, if you need one.</p>
+      </div>
+      <div class="photo" role="img" aria-label="Profile photo"></div>
+    </div>
+  </div>
+</body>
+</html>

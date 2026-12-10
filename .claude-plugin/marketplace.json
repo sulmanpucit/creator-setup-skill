@@ -1,0 +1,14 @@
+{
+  "name": "smarterwithsalman",
+  "description": "Free Claude skills from Smarter with Salman.",
+  "owner": {
+    "name": "Salman Aslam"
+  },
+  "plugins": [
+    {
+      "name": "creator-setup",
+      "source": "./plugins/creator-setup",
+      "description": "Guides you from no channel to finished social media profiles."
+    }
+  ]
+}
