@@ -68,7 +68,7 @@ Good to know:
 - **Only want one part?** Ask for it directly, for example "use the creator setup skill to write my bio" or "make my banner".
 - **Something looks wrong?** Tell Claude in plain words what you see. It checks the live profile and fixes it.
 
-### Without installing anything
+## Without installing anything
 
 The same job is available as a prompt you paste into a chat: [Start your creator journey: the setup prompt](https://claude.ai/artifact/M5DjXaf9mbJjS6tWbJ7gW5).
 
