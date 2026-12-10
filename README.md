@@ -4,6 +4,8 @@ By [Smarter with Salman](https://www.youtube.com/@smarterwithsalman). AI explain
 
 This skill guides you from no channel at all to finished profiles on the platforms you choose: name, handle, bio, profile picture, banner and settings. It works for YouTube, TikTok, Instagram, Facebook, X and LinkedIn.
 
+You don't need to be technical. If you can use a computer or a phone, you can use this.
+
 Plan for one focused evening.
 
 ## What it does
@@ -41,16 +43,30 @@ Or, inside a Claude Code session:
 /plugin install creator-setup@smarterwithsalman
 ```
 
-Then start it by typing `/creator-setup:creator-setup`, or just say "help me start a channel".
-
 ### Claude app (web or desktop)
 
 1. Download [`creator-setup.zip`](creator-setup.zip) from this repository.
 2. In Claude, open **Customize**, then **Skills**, and upload the zip.
 3. Code execution has to be switched on in your Claude settings for skills to work.
-4. Start a new chat and say "help me start a channel".
 
 The menu labels in the app change from time to time. If you can't find the upload button, look for "Skills" in the settings or customize area.
+
+## How to use it
+
+Once it is installed, you only have to ask.
+
+1. Open a new chat in Claude.
+2. Type: **Help me start a channel.**
+   In Claude Code you can also type `/creator-setup:creator-setup`.
+3. Claude tells you what it can do on your computer, then asks a few questions about you and what you want to make. Answer in your own words.
+4. From there it works through the steps one at a time. It stops and asks whenever it needs a decision, a login or a verification code from you.
+
+Good to know:
+
+- **Stopping and continuing.** You can stop at any point. Next time, say "continue my channel setup". In Claude Code it picks up from its progress file. In the Claude app, go back to the same chat.
+- **Already have accounts?** Say so when it asks. It renames them so you keep your followers.
+- **Only want one part?** Ask for it directly, for example "use the creator setup skill to write my bio" or "make my banner".
+- **Something looks wrong?** Tell Claude in plain words what you see. It checks the live profile and fixes it.
 
 ### Without installing anything
 
